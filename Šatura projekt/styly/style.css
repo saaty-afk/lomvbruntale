@@ -1,0 +1,135 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: "Segoe UI", Arial, sans-serif;
+    background-color: #f4f9ff;
+    color: #2b2b2b;
+    line-height: 1.7;
+}
+
+/* HLAVIČKA */
+header {
+    background: linear-gradient(135deg, #4da3ff, #79c2ff);
+    color: white;
+    padding: 35px 20px;
+    text-align: center;
+}
+
+header h1 {
+    
+    margin: 0;
+    font-size: 36px;
+    letter-spacing: 1px;
+}
+
+/* MENU */
+nav ul {
+    list-style: none;
+    padding: 0;
+    margin: 20px 0 0;
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    font-weight: 600;
+    padding-bottom: 5px;
+    border-bottom: 2px solid transparent;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    border-bottom: 2px solid white;
+}
+
+/* HLAVNÍ OBSAH */
+main {
+    max-width: 1000px;
+    margin: 40px auto;
+    padding: 0 20px;
+}
+
+/* SEKCE */
+section {
+    background-color: white;
+    padding: 30px;
+    margin-bottom: 35px;
+    border-radius: 10px;
+    box-shadow: 0 6px 18px rgba(0, 0, 0, 0.08);
+}
+
+/* NADPISY */
+h2 {
+    margin-top: 0;
+    font-size: 26px;
+    color: #1f6fd6;
+    border-left: 5px solid #79c2ff;
+    padding-left: 15px;
+}
+
+h3 {
+    color: #1f6fd6;
+    margin-top: 25px;
+}
+
+/* TEXT */
+p {
+    margin-bottom: 15px;
+}
+
+/* FOTKY */
+img {
+    width: 100%;
+    max-width: 450px;
+    border-radius: 8px;
+    margin: 10px 15px 10px 0;
+}
+
+/* FIGURE */
+figure {
+    display: inline-block;
+    margin: 10px;
+}
+
+figcaption {
+    font-size: 14px;
+    color: #555;
+    text-align: center;
+    margin-top: 6px;
+}
+
+/* SEZNAMY */
+ul {
+    padding-left: 22px;
+}
+
+li {
+    margin-bottom: 10px;
+}
+
+/* PATIČKA */
+footer {
+    background-color: #1f6fd6;
+    color: white;
+    text-align: center;
+    padding: 15px;
+    font-size: 14px;
+}
+
+/* MOBIL */
+@media (max-width: 700px) {
+    nav ul {
+        flex-direction: column;
+        gap: 12px;
+    }
+
+    header h1 {
+        font-size: 28px;
+    }
+}
